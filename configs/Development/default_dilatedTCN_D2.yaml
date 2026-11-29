@@ -1,0 +1,113 @@
+seed: 2026
+device: auto
+data:
+  root: /content/NEWMMGD_data/data_set
+  courses:
+  - a
+  - b
+  - c
+  subject_ids:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 7
+  - 8
+  - 10
+  - 12
+  - 13
+  - 14
+  - 15
+  - 16
+  - 17
+  - 18
+  - 19
+  - 22
+  - 23
+  - 24
+  - 25
+  train_subjects:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 7
+  - 8
+  - 10
+  - 12
+  - 13
+  - 14
+  - 15
+  val_subjects:
+  - 16
+  - 17
+  - 18
+  - 19
+  test_subjects:
+  - 22
+  - 23
+  - 24
+  - 25
+  sampling_hz: 60
+  short_window_s: 1.0
+  long_window_s: 3.0
+  stride_frames: 30
+  horizons_ms:
+  - 150
+  - 400
+  - 900
+  use_video: false
+  video_size:
+  - 224
+  - 224
+  roi_size: 224
+  gaze_y_origin: top
+  use_insole_imu: true
+  cache_index: null
+model:
+  hidden: 128
+  temporal_layers: 4
+  graph_layers: 3
+  dropout: 0.15
+  visual_backbone: mobilenet_v3_small
+  pretrained_visual: true
+  freeze_visual: true
+  num_walk_modes: 7
+  num_walk_orientations: 5
+  
+  temporal_encoder: dilated_tcn
+  temporal_kernel_size: 3
+  temporal_dilations:
+  - 1
+  - 2
+  - 4
+  - 8
+  temporal_pyramid_scales:
+  - 1
+  - 2
+  - 4
+  temporal_pyramid_branch_hidden: 64
+  temporal_causal: true
+loss:
+  angle: 1.0
+  velocity: 0.01
+  derivative: 0.0
+  bone: 0.01
+  contact: 0.0
+  smooth: 0.0
+  auxiliary_contact: 0.1
+  auxiliary_mode: 0.05
+  auxiliary_orientation: 0.0
+train:
+  epochs: 50
+  batch_size: 8
+  num_workers: 8
+  lr: 0.0001
+  weight_decay: 0.0001
+  grad_clip: 1.0
+  early_stopping: 10
+  output_dir: runs/D2
+  class_weight_exponent: 0.5
+  class_weight_max: 5.0

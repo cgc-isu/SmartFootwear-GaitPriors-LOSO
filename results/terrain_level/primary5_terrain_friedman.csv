@@ -1,0 +1,7 @@
+method,joint_family,n_complete_subjects,n_terrains,terrains,test,statistic,p_raw
+D2,Hip,20,5,walk|slope_down|slope_up|stairs_down|stairs_up,friedman,51.079999999999984,2.1479286493461647e-10
+D2,Knee,20,5,walk|slope_down|slope_up|stairs_down|stairs_up,friedman,37.72000000000003,1.2799273385665282e-07
+D2,Ankle,20,5,walk|slope_down|slope_up|stairs_down|stairs_up,friedman,41.639999999999986,1.98081370886545e-08
+D2-TP,Hip,20,5,walk|slope_down|slope_up|stairs_down|stairs_up,friedman,40.160000000000025,4.0108591395130815e-08
+D2-TP,Knee,20,5,walk|slope_down|slope_up|stairs_down|stairs_up,friedman,35.56,3.564016448360819e-07
+D2-TP,Ankle,20,5,walk|slope_down|slope_up|stairs_down|stairs_up,friedman,43.68000000000001,7.476608063812616e-09

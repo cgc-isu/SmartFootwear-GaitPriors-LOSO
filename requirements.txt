@@ -1,0 +1,28 @@
+# SmartFootwear-GaitPriors-LOSO
+# Python dependencies identified from the available research scripts.
+# This is a provisional dependency list, not a tested, version-locked environment.
+# Record the exact tested Python/CUDA/PyTorch versions before archival release.
+
+# Numerical computation and tabular data processing
+numpy
+pandas
+scipy
+
+# Neural-network training and inference
+# Install a mutually compatible torch/torchvision pair for the target CPU/CUDA platform.
+torch
+torchvision
+
+# YAML model and training configurations
+PyYAML
+
+# Training progress and analysis figures
+tqdm
+matplotlib
+
+# Optional: only if running legacy five-fold development scripts (splits.py)
+# scikit-learn
+
+# Not listed: Python standard-library modules or local ssvmocap package modules.
+# The optional video pipeline references a local video.py that was not among
+# the inspected files; check its third-party imports if that branch is released.

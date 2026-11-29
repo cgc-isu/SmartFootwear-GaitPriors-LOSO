@@ -1,0 +1,8 @@
+ground_truth\predicted,walk,slope_up,slope_down,stairs_up,stairs_down,pavement_up,pavement_down
+walk,21914,4266,6006,949,513,458,664
+slope_up,3437,4279,353,458,162,190,82
+slope_down,4085,347,6936,131,301,45,130
+stairs_up,278,254,96,4459,144,34,10
+stairs_down,156,61,123,123,2496,4,15
+pavement_up,197,74,32,24,6,76,23
+pavement_down,230,57,65,7,23,16,42

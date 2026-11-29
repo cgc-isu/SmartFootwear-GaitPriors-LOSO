@@ -1,0 +1,10 @@
+joint_family,metric,n_subjects,mean_deg,sd_deg
+Hip,reference_phase_mae_deg,20,6.059649854142094,2.3916759945967834
+Hip,estimated_phase_mae_deg,20,6.1356888681956105,2.520045508222631
+Hip,delta_mae_estimated_minus_reference_deg,20,0.07603901405351812,0.6871928946184935
+Knee,reference_phase_mae_deg,20,8.200256743172345,2.5547868323204743
+Knee,estimated_phase_mae_deg,20,8.288081862155483,2.507893371879621
+Knee,delta_mae_estimated_minus_reference_deg,20,0.08782511898313664,1.4728175114692146
+Ankle,reference_phase_mae_deg,20,5.866348860883994,3.277111466501099
+Ankle,estimated_phase_mae_deg,20,5.882503340721004,3.4245638870710517
+Ankle,delta_mae_estimated_minus_reference_deg,20,0.01615447983701054,0.5026240534588783

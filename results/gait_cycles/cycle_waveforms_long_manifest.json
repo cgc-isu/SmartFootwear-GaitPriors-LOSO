@@ -1,0 +1,782 @@
+[
+  {
+    "subject": 1,
+    "d2_rows": 838704,
+    "d2tp_rows": 838704,
+    "matched_rows": 838704,
+    "max_gt_difference_deg": 0.0,
+    "n_cycles": 1384,
+    "n_template_subjects_min": 17,
+    "n_template_subjects_max": 17,
+    "config": "runs/LOSO_final/DilatedTCN_TP/test_01/config_loso.yaml",
+    "d2_cycle_file": "runs/LOSO_final/D2/test_01/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_01/all_gait_cycles_angles.csv",
+    "d2tp_cycle_file": "runs/LOSO_final/DilatedTCN_TP/test_01/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_01/all_gait_cycles_angles.csv",
+    "train_subjects": [
+      4,
+      5,
+      7,
+      8,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      22,
+      23,
+      24,
+      25
+    ],
+    "val_subjects": [
+      2,
+      3
+    ],
+    "test_subjects": [
+      1
+    ]
+  },
+  {
+    "subject": 2,
+    "d2_rows": 761742,
+    "d2tp_rows": 761742,
+    "matched_rows": 761742,
+    "max_gt_difference_deg": 0.0,
+    "n_cycles": 1257,
+    "n_template_subjects_min": 17,
+    "n_template_subjects_max": 17,
+    "config": "runs/LOSO_final/DilatedTCN_TP/test_02/config_loso.yaml",
+    "d2_cycle_file": "runs/LOSO_final/D2/test_02/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_02/all_gait_cycles_angles.csv",
+    "d2tp_cycle_file": "runs/LOSO_final/DilatedTCN_TP/test_02/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_02/all_gait_cycles_angles.csv",
+    "train_subjects": [
+      1,
+      5,
+      7,
+      8,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      22,
+      23,
+      24,
+      25
+    ],
+    "val_subjects": [
+      3,
+      4
+    ],
+    "test_subjects": [
+      2
+    ]
+  },
+  {
+    "subject": 3,
+    "d2_rows": 715080,
+    "d2tp_rows": 715080,
+    "matched_rows": 715080,
+    "max_gt_difference_deg": 0.0,
+    "n_cycles": 1180,
+    "n_template_subjects_min": 17,
+    "n_template_subjects_max": 17,
+    "config": "runs/LOSO_final/DilatedTCN_TP/test_03/config_loso.yaml",
+    "d2_cycle_file": "runs/LOSO_final/D2/test_03/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_03/all_gait_cycles_angles.csv",
+    "d2tp_cycle_file": "runs/LOSO_final/DilatedTCN_TP/test_03/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_03/all_gait_cycles_angles.csv",
+    "train_subjects": [
+      1,
+      2,
+      7,
+      8,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      22,
+      23,
+      24,
+      25
+    ],
+    "val_subjects": [
+      4,
+      5
+    ],
+    "test_subjects": [
+      3
+    ]
+  },
+  {
+    "subject": 4,
+    "d2_rows": 779316,
+    "d2tp_rows": 779316,
+    "matched_rows": 779316,
+    "max_gt_difference_deg": 0.0,
+    "n_cycles": 1286,
+    "n_template_subjects_min": 17,
+    "n_template_subjects_max": 17,
+    "config": "runs/LOSO_final/DilatedTCN_TP/test_04/config_loso.yaml",
+    "d2_cycle_file": "runs/LOSO_final/D2/test_04/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_04/all_gait_cycles_angles.csv",
+    "d2tp_cycle_file": "runs/LOSO_final/DilatedTCN_TP/test_04/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_04/all_gait_cycles_angles.csv",
+    "train_subjects": [
+      1,
+      2,
+      3,
+      8,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      22,
+      23,
+      24,
+      25
+    ],
+    "val_subjects": [
+      5,
+      7
+    ],
+    "test_subjects": [
+      4
+    ]
+  },
+  {
+    "subject": 5,
+    "d2_rows": 709020,
+    "d2tp_rows": 709020,
+    "matched_rows": 709020,
+    "max_gt_difference_deg": 0.0,
+    "n_cycles": 1170,
+    "n_template_subjects_min": 17,
+    "n_template_subjects_max": 17,
+    "config": "runs/LOSO_final/DilatedTCN_TP/test_05/config_loso.yaml",
+    "d2_cycle_file": "runs/LOSO_final/D2/test_05/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_05/all_gait_cycles_angles.csv",
+    "d2tp_cycle_file": "runs/LOSO_final/DilatedTCN_TP/test_05/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_05/all_gait_cycles_angles.csv",
+    "train_subjects": [
+      1,
+      2,
+      3,
+      4,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      22,
+      23,
+      24,
+      25
+    ],
+    "val_subjects": [
+      7,
+      8
+    ],
+    "test_subjects": [
+      5
+    ]
+  },
+  {
+    "subject": 7,
+    "d2_rows": 796890,
+    "d2tp_rows": 796890,
+    "matched_rows": 796890,
+    "max_gt_difference_deg": 0.0,
+    "n_cycles": 1315,
+    "n_template_subjects_min": 17,
+    "n_template_subjects_max": 17,
+    "config": "runs/LOSO_final/DilatedTCN_TP/test_07/config_loso.yaml",
+    "d2_cycle_file": "runs/LOSO_final/D2/test_07/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_07/all_gait_cycles_angles.csv",
+    "d2tp_cycle_file": "runs/LOSO_final/DilatedTCN_TP/test_07/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_07/all_gait_cycles_angles.csv",
+    "train_subjects": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      22,
+      23,
+      24,
+      25
+    ],
+    "val_subjects": [
+      8,
+      10
+    ],
+    "test_subjects": [
+      7
+    ]
+  },
+  {
+    "subject": 8,
+    "d2_rows": 835674,
+    "d2tp_rows": 835674,
+    "matched_rows": 835674,
+    "max_gt_difference_deg": 0.0,
+    "n_cycles": 1379,
+    "n_template_subjects_min": 17,
+    "n_template_subjects_max": 17,
+    "config": "runs/LOSO_final/DilatedTCN_TP/test_08/config_loso.yaml",
+    "d2_cycle_file": "runs/LOSO_final/D2/test_08/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_08/all_gait_cycles_angles.csv",
+    "d2tp_cycle_file": "runs/LOSO_final/DilatedTCN_TP/test_08/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_08/all_gait_cycles_angles.csv",
+    "train_subjects": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      22,
+      23,
+      24,
+      25
+    ],
+    "val_subjects": [
+      10,
+      12
+    ],
+    "test_subjects": [
+      8
+    ]
+  },
+  {
+    "subject": 10,
+    "d2_rows": 799920,
+    "d2tp_rows": 799920,
+    "matched_rows": 799920,
+    "max_gt_difference_deg": 0.0,
+    "n_cycles": 1320,
+    "n_template_subjects_min": 17,
+    "n_template_subjects_max": 17,
+    "config": "runs/LOSO_final/DilatedTCN_TP/test_10/config_loso.yaml",
+    "d2_cycle_file": "runs/LOSO_final/D2/test_10/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_10/all_gait_cycles_angles.csv",
+    "d2tp_cycle_file": "runs/LOSO_final/DilatedTCN_TP/test_10/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_10/all_gait_cycles_angles.csv",
+    "train_subjects": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      22,
+      23,
+      24,
+      25
+    ],
+    "val_subjects": [
+      12,
+      13
+    ],
+    "test_subjects": [
+      10
+    ]
+  },
+  {
+    "subject": 12,
+    "d2_rows": 910212,
+    "d2tp_rows": 910212,
+    "matched_rows": 910212,
+    "max_gt_difference_deg": 0.0,
+    "n_cycles": 1502,
+    "n_template_subjects_min": 17,
+    "n_template_subjects_max": 17,
+    "config": "runs/LOSO_final/DilatedTCN_TP/test_12/config_loso.yaml",
+    "d2_cycle_file": "runs/LOSO_final/D2/test_12/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_12/all_gait_cycles_angles.csv",
+    "d2tp_cycle_file": "runs/LOSO_final/DilatedTCN_TP/test_12/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_12/all_gait_cycles_angles.csv",
+    "train_subjects": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      10,
+      15,
+      16,
+      17,
+      18,
+      19,
+      22,
+      23,
+      24,
+      25
+    ],
+    "val_subjects": [
+      13,
+      14
+    ],
+    "test_subjects": [
+      12
+    ]
+  },
+  {
+    "subject": 13,
+    "d2_rows": 802950,
+    "d2tp_rows": 802950,
+    "matched_rows": 802950,
+    "max_gt_difference_deg": 0.0,
+    "n_cycles": 1325,
+    "n_template_subjects_min": 1,
+    "n_template_subjects_max": 17,
+    "config": "runs/LOSO_final/DilatedTCN_TP/test_13/config_loso.yaml",
+    "d2_cycle_file": "runs/LOSO_final/D2/test_13/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_13/all_gait_cycles_angles.csv",
+    "d2tp_cycle_file": "runs/LOSO_final/DilatedTCN_TP/test_13/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_13/all_gait_cycles_angles.csv",
+    "train_subjects": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      10,
+      12,
+      16,
+      17,
+      18,
+      19,
+      22,
+      23,
+      24,
+      25
+    ],
+    "val_subjects": [
+      14,
+      15
+    ],
+    "test_subjects": [
+      13
+    ]
+  },
+  {
+    "subject": 14,
+    "d2_rows": 764166,
+    "d2tp_rows": 764166,
+    "matched_rows": 764166,
+    "max_gt_difference_deg": 0.0,
+    "n_cycles": 1261,
+    "n_template_subjects_min": 17,
+    "n_template_subjects_max": 17,
+    "config": "runs/LOSO_final/DilatedTCN_TP/test_14/config_loso.yaml",
+    "d2_cycle_file": "runs/LOSO_final/D2/test_14/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_14/all_gait_cycles_angles.csv",
+    "d2tp_cycle_file": "runs/LOSO_final/DilatedTCN_TP/test_14/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_14/all_gait_cycles_angles.csv",
+    "train_subjects": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      10,
+      12,
+      13,
+      17,
+      18,
+      19,
+      22,
+      23,
+      24,
+      25
+    ],
+    "val_subjects": [
+      15,
+      16
+    ],
+    "test_subjects": [
+      14
+    ]
+  },
+  {
+    "subject": 15,
+    "d2_rows": 789618,
+    "d2tp_rows": 789618,
+    "matched_rows": 789618,
+    "max_gt_difference_deg": 0.0,
+    "n_cycles": 1303,
+    "n_template_subjects_min": 17,
+    "n_template_subjects_max": 17,
+    "config": "runs/LOSO_final/DilatedTCN_TP/test_15/config_loso.yaml",
+    "d2_cycle_file": "runs/LOSO_final/D2/test_15/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_15/all_gait_cycles_angles.csv",
+    "d2tp_cycle_file": "runs/LOSO_final/DilatedTCN_TP/test_15/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_15/all_gait_cycles_angles.csv",
+    "train_subjects": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      10,
+      12,
+      13,
+      14,
+      18,
+      19,
+      22,
+      23,
+      24,
+      25
+    ],
+    "val_subjects": [
+      16,
+      17
+    ],
+    "test_subjects": [
+      15
+    ]
+  },
+  {
+    "subject": 16,
+    "d2_rows": 829614,
+    "d2tp_rows": 829614,
+    "matched_rows": 829614,
+    "max_gt_difference_deg": 0.0,
+    "n_cycles": 1369,
+    "n_template_subjects_min": 17,
+    "n_template_subjects_max": 17,
+    "config": "runs/LOSO_final/DilatedTCN_TP/test_16/config_loso.yaml",
+    "d2_cycle_file": "runs/LOSO_final/D2/test_16/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_16/all_gait_cycles_angles.csv",
+    "d2tp_cycle_file": "runs/LOSO_final/DilatedTCN_TP/test_16/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_16/all_gait_cycles_angles.csv",
+    "train_subjects": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      10,
+      12,
+      13,
+      14,
+      15,
+      19,
+      22,
+      23,
+      24,
+      25
+    ],
+    "val_subjects": [
+      17,
+      18
+    ],
+    "test_subjects": [
+      16
+    ]
+  },
+  {
+    "subject": 17,
+    "d2_rows": 664782,
+    "d2tp_rows": 664782,
+    "matched_rows": 664782,
+    "max_gt_difference_deg": 0.0,
+    "n_cycles": 1097,
+    "n_template_subjects_min": 17,
+    "n_template_subjects_max": 17,
+    "config": "runs/LOSO_final/DilatedTCN_TP/test_17/config_loso.yaml",
+    "d2_cycle_file": "runs/LOSO_final/D2/test_17/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_17/all_gait_cycles_angles.csv",
+    "d2tp_cycle_file": "runs/LOSO_final/DilatedTCN_TP/test_17/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_17/all_gait_cycles_angles.csv",
+    "train_subjects": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      22,
+      23,
+      24,
+      25
+    ],
+    "val_subjects": [
+      18,
+      19
+    ],
+    "test_subjects": [
+      17
+    ]
+  },
+  {
+    "subject": 18,
+    "d2_rows": 829008,
+    "d2tp_rows": 829008,
+    "matched_rows": 829008,
+    "max_gt_difference_deg": 0.0,
+    "n_cycles": 1368,
+    "n_template_subjects_min": 17,
+    "n_template_subjects_max": 17,
+    "config": "runs/LOSO_final/DilatedTCN_TP/test_18/config_loso.yaml",
+    "d2_cycle_file": "runs/LOSO_final/D2/test_18/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_18/all_gait_cycles_angles.csv",
+    "d2tp_cycle_file": "runs/LOSO_final/DilatedTCN_TP/test_18/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_18/all_gait_cycles_angles.csv",
+    "train_subjects": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      23,
+      24,
+      25
+    ],
+    "val_subjects": [
+      19,
+      22
+    ],
+    "test_subjects": [
+      18
+    ]
+  },
+  {
+    "subject": 19,
+    "d2_rows": 733866,
+    "d2tp_rows": 733866,
+    "matched_rows": 733866,
+    "max_gt_difference_deg": 0.0,
+    "n_cycles": 1211,
+    "n_template_subjects_min": 17,
+    "n_template_subjects_max": 17,
+    "config": "runs/LOSO_final/DilatedTCN_TP/test_19/config_loso.yaml",
+    "d2_cycle_file": "runs/LOSO_final/D2/test_19/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_19/all_gait_cycles_angles.csv",
+    "d2tp_cycle_file": "runs/LOSO_final/DilatedTCN_TP/test_19/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_19/all_gait_cycles_angles.csv",
+    "train_subjects": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      24,
+      25
+    ],
+    "val_subjects": [
+      22,
+      23
+    ],
+    "test_subjects": [
+      19
+    ]
+  },
+  {
+    "subject": 22,
+    "d2_rows": 672054,
+    "d2tp_rows": 672054,
+    "matched_rows": 672054,
+    "max_gt_difference_deg": 0.0,
+    "n_cycles": 1109,
+    "n_template_subjects_min": 17,
+    "n_template_subjects_max": 17,
+    "config": "runs/LOSO_final/DilatedTCN_TP/test_22/config_loso.yaml",
+    "d2_cycle_file": "runs/LOSO_final/D2/test_22/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_22/all_gait_cycles_angles.csv",
+    "d2tp_cycle_file": "runs/LOSO_final/DilatedTCN_TP/test_22/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_22/all_gait_cycles_angles.csv",
+    "train_subjects": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      25
+    ],
+    "val_subjects": [
+      23,
+      24
+    ],
+    "test_subjects": [
+      22
+    ]
+  },
+  {
+    "subject": 23,
+    "d2_rows": 789012,
+    "d2tp_rows": 789012,
+    "matched_rows": 789012,
+    "max_gt_difference_deg": 0.0,
+    "n_cycles": 1302,
+    "n_template_subjects_min": 17,
+    "n_template_subjects_max": 17,
+    "config": "runs/LOSO_final/DilatedTCN_TP/test_23/config_loso.yaml",
+    "d2_cycle_file": "runs/LOSO_final/D2/test_23/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_23/all_gait_cycles_angles.csv",
+    "d2tp_cycle_file": "runs/LOSO_final/DilatedTCN_TP/test_23/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_23/all_gait_cycles_angles.csv",
+    "train_subjects": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      22
+    ],
+    "val_subjects": [
+      24,
+      25
+    ],
+    "test_subjects": [
+      23
+    ]
+  },
+  {
+    "subject": 24,
+    "d2_rows": 816282,
+    "d2tp_rows": 816282,
+    "matched_rows": 816282,
+    "max_gt_difference_deg": 0.0,
+    "n_cycles": 1347,
+    "n_template_subjects_min": 17,
+    "n_template_subjects_max": 17,
+    "config": "runs/LOSO_final/DilatedTCN_TP/test_24/config_loso.yaml",
+    "d2_cycle_file": "runs/LOSO_final/D2/test_24/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_24/all_gait_cycles_angles.csv",
+    "d2tp_cycle_file": "runs/LOSO_final/DilatedTCN_TP/test_24/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_24/all_gait_cycles_angles.csv",
+    "train_subjects": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      22,
+      23
+    ],
+    "val_subjects": [
+      25,
+      1
+    ],
+    "test_subjects": [
+      24
+    ]
+  },
+  {
+    "subject": 25,
+    "d2_rows": 856278,
+    "d2tp_rows": 856278,
+    "matched_rows": 856278,
+    "max_gt_difference_deg": 0.0,
+    "n_cycles": 1413,
+    "n_template_subjects_min": 1,
+    "n_template_subjects_max": 17,
+    "config": "runs/LOSO_final/DilatedTCN_TP/test_25/config_loso.yaml",
+    "d2_cycle_file": "runs/LOSO_final/D2/test_25/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_25/all_gait_cycles_angles.csv",
+    "d2tp_cycle_file": "runs/LOSO_final/DilatedTCN_TP/test_25/gait_cycle_eval/encoder_dilated_tcn/video_false/subject_25/all_gait_cycles_angles.csv",
+    "train_subjects": [
+      3,
+      4,
+      5,
+      7,
+      8,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      22,
+      23,
+      24
+    ],
+    "val_subjects": [
+      1,
+      2
+    ],
+    "test_subjects": [
+      25
+    ]
+  }
+]
